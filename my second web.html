@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hocan's Enterprises Limited</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    header {
+      background-color: #0288d1;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      background-color: #2e7d32;
+      text-align: center;
+      padding: 0.5rem;
+    }
+    nav a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    section {
+      padding: 2rem;
+    }
+    .page {
+      display: none;
+    }
+    .active {
+      display: block;
+    }
+
+    /* Home Page */
+    #home {
+      background: linear-gradient(to bottom right, #e0ecfa, #b2ebf2);
+      color: #004d60;
+    }
+    #home .features ul {
+      list-style: none;
+      padding: 0;
+    }
+    #home .features li {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    /* About Page */
+    #about {
+      background-color: #fff8e1;
+      color: #5d4037;
+    }
+
+    /* Services Page */
+    #services {
+      background-color: #f3e5f5;
+      color: #4a148c;
+    }
+    #services ul {
+      list-style-type: square;
+    }
+
+    /* Contact Page */
+    #contact {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+    }
+    #contact form {
+      background-color: #c8e6c9;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    #contact input, #contact textarea {
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+    #contact button {
+      background-color: #388e3c;
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #0288d1;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hocan's Enterprises Limited</h1>
+  </header>
+  <nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('about')">About</a>
+    <a onclick="showPage('services')">Services</a>
+    <a onclick="showPage('contact')">Contact</a>
+  </nav>
+
+  <!-- Home Page -->
+  <section id="home" class="page active">
+    <h2>Hocan`s enterprise Empower Local Business Through Innovation</h2>
+    <p>We specialize in branding, web development,graphic design,flyers,online classes concerning the web technologies and digital solutions tailored for Kirinyaga university students  and beyond.</p>
+    <div class="features">
+      <h3>Key Features</h3>
+      <ol>
+        <li><i> Custom Business Websites</i></li>
+        <li><i> Branding & Logo Design</i></li>
+        <li><i> WhatsApp Integration</i></li>
+        <li> <i> Local Market Solutions</i></li>
+        <li> <i> graphic designs</i></li>
+    
+        </section>
+<img src="Hcn/official.jpg" alt="my official photo">
+        <p><b> we also offer online courses</b></p>
+    
+      </ul>
+    </div>
+  </section>
+
+  <!-- About Page -->
+  <section id="about" class="page">
+    <h2>About Us</h2>
+    <p>Hocan's Enterprises is a Kirinyaga-based company focused on empowering local businesses with digital tools and branding expertise. We believe in practical, welcoming digital experiences that help businesses grow and connect with their communities.</p>
+  </section>
+
+  <!-- Services Page -->
+  <section id="services" class="page">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Website Design & Development</li>
+      <li>Logo & Banner Creation</li>
+      <li>Digital Marketing</li>
+      <li>Business Consulting</li>
+      <li>graphic design(flyers)</li>
+      <li>online courses</li>
+    </ul>
+  </section>
+
+  <!-- Contact Page -->
+  <section id="contact" class="page">
+    <h2>Contact Us</h2>
+    <form>
+      <label>First Name:</label><br />
+      <input type="text" /><br />
+      <label>Second Name:</label>
+      <input type="text"/><br/>
+      <label>Email:</label><br />
+      <input type="email" /><br />
+      <label>Message:</label><br />
+      <textarea columns="5"></textarea><br />
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Hocan's Enterprises Limited</p>
+    <p>&copy;Abraham Kipkoech company limited</p>
+  </footer>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
+</body>
+</html>
